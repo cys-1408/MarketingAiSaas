@@ -1,2 +1,57 @@
-/.pytest_cache
-/.venv
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+credentials.json
+secrets/
+
+# Python environments, dependencies and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.*cache/
+.coverage*
+htmlcov/
+*.egg-info/
+
+# Web dependencies and compiled assets
+node_modules/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# Local workspaces, user uploads and exports
+*.db
+*.db-*
+*.db.*
+*.sqlite*
+uploads/
+exports/
+backups/
+*.csv
+!/Marketing-Copilot-Test.csv
+*.xlsx
+*.docx
+*.zip
+
+# Logs and temporary test artifacts
+*.log
+test-results/
+playwright-report/
+coverage/
+*.tmp
+~$*
+
+# Editor and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,13 @@
+*
+!*.py
+!*.ts
+!*.tsx
+!*.css
+!index.html
+!tsconfig.json
+!package*.json
+!requirements.lock
+!alembic.ini
+!migrations
+!migrations/**
+

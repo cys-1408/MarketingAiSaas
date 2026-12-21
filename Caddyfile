@@ -1,0 +1,23 @@
+{
+    default_sni 127.0.0.1
+}
+{$COPILOT_SITE} {
+    encode zstd gzip
+    header {
+        Strict-Transport-Security "max-age=15552000"
+        X-Content-Type-Options nosniff
+        Referrer-Policy no-referrer
+        -Server
+    }
+    request_body {
+        max_size 11MB
+    }
+    @private path /metrics /docs /docs/* /redoc /openapi.json
+    respond @private 404
+    reverse_proxy api:8000 {
+        transport http {
+            response_header_timeout 150s
+        }
+    }
+}
+

@@ -1,0 +1,481 @@
+date,campaign,channel,product,segment,message,landing_page,attribution,spend,impressions,clicks,sessions,leads,purchases,revenue,new_customers,feedback
+2026-10-23,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,48.44,7570,424,405,118,18,1422,5,Great value for the price.
+2026-10-23,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,42.85,6404,365,348,99,24,696,18,The product photos helped me decide.
+2026-10-23,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,258.87,7018,358,313,81,21,1659,16,Easy checkout and fast shipping.
+2026-10-23,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,250.18,5974,331,311,63,24,696,14,Where can I find the return policy?
+2026-10-23,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,43.48,2919,90,71,19,3,237,2,The product photos helped me decide.
+2026-10-23,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,72.86,7232,181,142,29,6,174,3,Can I get this in another color?
+2026-10-23,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,32.40,7183,99,75,22,3,237,1,Can I get this in another color?
+2026-10-23,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,25.40,7327,80,67,13,2,58,2,Can I get this in another color?
+2026-10-24,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,31.08,3487,237,216,37,10,790,6,
+2026-10-24,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,46.73,7594,384,363,66,17,493,13,
+2026-10-24,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,187.54,5483,231,218,63,21,1659,16,
+2026-10-24,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,238.48,6789,308,284,64,23,667,7,
+2026-10-24,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,49.91,4452,110,99,30,5,395,4,
+2026-10-24,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,56.86,4682,123,113,26,3,87,2,
+2026-10-24,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,27.45,7718,90,86,20,3,237,2,
+2026-10-24,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,17.60,4837,51,47,15,2,58,1,
+2026-10-25,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,25.93,4384,231,170,47,8,632,5,
+2026-10-25,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,63.55,8115,550,496,94,23,667,10,
+2026-10-25,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,136.73,3338,179,136,37,9,711,3,
+2026-10-25,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,286.74,8214,351,319,52,17,493,9,
+2026-10-25,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,79.69,5840,174,163,50,10,790,6,
+2026-10-25,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,29.70,2850,71,61,18,2,58,1,
+2026-10-25,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,27.36,6590,93,81,24,2,158,1,
+2026-10-25,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,16.11,4428,55,50,13,1,29,0,
+2026-10-26,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,21.22,3932,193,156,31,6,474,5,Great value for the price.
+2026-10-26,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,25.01,4145,206,177,51,13,377,6,Easy checkout and fast shipping.
+2026-10-26,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,292.70,7344,416,334,74,28,2212,13,Where can I find the return policy?
+2026-10-26,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,276.55,8107,355,263,70,16,464,12,Where can I find the return policy?
+2026-10-26,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,61.49,5898,151,134,37,7,553,2,Great value for the price.
+2026-10-26,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,52.99,5780,133,121,29,5,145,4,Can I get this in another color?
+2026-10-26,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,11.89,3516,35,29,7,1,79,1,Great value for the price.
+2026-10-26,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,15.57,4436,49,46,11,1,29,1,Easy checkout and fast shipping.
+2026-10-27,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,38.77,5985,306,234,63,14,1106,4,
+2026-10-27,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,54.13,6714,445,360,109,22,638,8,
+2026-10-27,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,181.86,5349,259,200,55,17,1343,12,
+2026-10-27,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,115.73,3612,143,134,36,11,319,7,
+2026-10-27,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,83.51,8542,201,183,32,4,316,3,
+2026-10-27,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,88.93,6717,189,167,30,5,145,2,
+2026-10-27,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,16.54,4625,54,46,13,2,158,1,
+2026-10-27,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,21.56,5181,64,55,14,1,29,1,
+2026-10-28,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,38.80,4830,340,311,50,12,948,4,
+2026-10-28,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,39.62,5931,314,240,69,16,464,5,
+2026-10-28,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,230.47,7444,297,223,62,14,1106,4,
+2026-10-28,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,318.75,7448,407,355,108,31,899,10,
+2026-10-28,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,71.30,5348,151,143,41,6,474,4,
+2026-10-28,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,64.14,6843,148,129,25,3,87,1,
+2026-10-28,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,19.77,4766,62,46,8,1,79,1,
+2026-10-28,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,23.19,7811,78,71,16,2,58,1,
+2026-10-29,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,58.83,7348,499,466,137,34,2686,14,The product photos helped me decide.
+2026-10-29,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,43.14,6672,382,302,81,16,464,13,Easy checkout and fast shipping.
+2026-10-29,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,137.85,3496,198,165,33,11,869,9,Can I get this in another color?
+2026-10-29,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,189.19,6493,253,195,47,11,319,4,Can I get this in another color?
+2026-10-29,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,87.73,8086,197,154,31,4,316,1,The product photos helped me decide.
+2026-10-29,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,52.35,4410,120,104,25,4,116,3,The product photos helped me decide.
+2026-10-29,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,35.82,7684,103,98,21,2,158,1,The product photos helped me decide.
+2026-10-29,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,30.65,8527,98,81,19,2,58,2,Easy checkout and fast shipping.
+2026-10-30,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,40.94,5484,376,291,74,14,1106,4,
+2026-10-30,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,37.32,4964,304,241,42,11,319,6,
+2026-10-30,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,257.38,7230,337,303,84,21,1659,6,
+2026-10-30,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,240.91,7160,305,250,74,28,812,15,
+2026-10-30,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,69.24,6624,159,133,30,6,474,2,
+2026-10-30,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,97.57,7747,227,200,61,10,290,5,
+2026-10-30,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,28.80,7308,83,75,20,2,158,2,
+2026-10-30,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,14.05,4370,43,40,8,1,29,1,
+2026-10-31,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,48.64,6398,444,332,88,21,1659,11,
+2026-10-31,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,42.02,6551,331,305,64,12,348,6,
+2026-10-31,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,159.20,4425,217,205,45,13,1027,9,
+2026-10-31,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,212.91,6392,268,235,68,21,609,15,
+2026-10-31,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,46.99,3775,111,99,24,4,316,1,
+2026-10-31,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,104.96,8063,232,206,62,12,348,6,
+2026-10-31,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,23.15,5146,68,57,14,1,79,1,
+2026-10-31,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,28.16,7142,84,65,18,3,87,1,
+2026-11-01,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,45.11,4723,343,297,67,18,1422,12,The product photos helped me decide.
+2026-11-01,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,66.41,8347,517,438,103,22,638,14,Can I get this in another color?
+2026-11-01,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,122.84,3976,169,157,27,9,711,7,The product photos helped me decide.
+2026-11-01,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,251.63,7569,313,255,56,18,522,10,Great value for the price.
+2026-11-01,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,77.85,7158,176,144,31,4,316,1,Great value for the price.
+2026-11-01,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,43.61,3086,96,92,21,4,116,2,Where can I find the return policy?
+2026-11-01,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,27.98,6980,88,79,18,3,237,1,Great value for the price.
+2026-11-01,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,32.00,7011,99,91,20,2,58,1,The product photos helped me decide.
+2026-11-02,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,34.42,4795,292,237,60,15,1185,8,
+2026-11-02,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,29.94,5382,267,253,64,18,522,7,
+2026-11-02,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,138.22,3519,172,133,34,12,948,9,
+2026-11-02,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,171.20,5003,244,187,40,10,290,4,
+2026-11-02,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,52.94,3521,111,94,20,4,316,3,
+2026-11-02,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,57.78,5708,126,111,32,6,174,3,
+2026-11-02,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,12.36,3268,38,29,7,1,79,1,
+2026-11-02,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,40.24,8587,120,105,17,2,58,1,
+2026-11-03,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,50.42,6607,456,437,100,19,1501,7,
+2026-11-03,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,39.18,6028,333,270,59,9,261,8,
+2026-11-03,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,103.12,3375,130,124,25,7,553,3,
+2026-11-03,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,195.61,5296,265,210,34,12,348,5,
+2026-11-03,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,69.07,5541,159,136,30,5,395,4,
+2026-11-03,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,42.92,3210,89,83,24,3,87,1,
+2026-11-03,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,23.28,6989,75,65,12,2,158,2,
+2026-11-03,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,22.85,5743,67,59,10,1,29,1,
+2026-11-04,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,57.66,8105,479,417,125,29,2291,19,The product photos helped me decide.
+2026-11-04,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,47.29,6139,407,299,48,11,319,9,Great value for the price.
+2026-11-04,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,186.05,4637,253,229,70,21,1659,13,Easy checkout and fast shipping.
+2026-11-04,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,118.96,3919,160,139,24,7,203,6,Where can I find the return policy?
+2026-11-04,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,76.58,7210,166,145,45,5,395,3,Great value for the price.
+2026-11-04,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,60.17,5032,136,124,25,4,116,2,Easy checkout and fast shipping.
+2026-11-04,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,29.41,8069,97,75,19,3,237,2,The product photos helped me decide.
+2026-11-04,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,27.74,6682,80,61,11,2,58,1,Can I get this in another color?
+2026-11-05,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,34.58,5591,280,220,53,11,869,4,
+2026-11-05,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,45.51,6113,418,306,86,24,696,19,
+2026-11-05,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,347.68,8441,417,310,90,25,1975,21,
+2026-11-05,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,277.03,7432,388,345,62,15,435,10,
+2026-11-05,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,80.64,8387,196,181,38,5,395,1,
+2026-11-05,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,105.39,6987,226,216,51,7,203,5,
+2026-11-05,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,21.69,6011,71,65,14,2,158,1,
+2026-11-05,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,12.29,3341,36,34,7,1,29,1,
+2026-11-06,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,43.36,5214,341,277,86,19,1501,14,
+2026-11-06,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,60.87,6707,486,395,81,20,580,9,
+2026-11-06,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,212.26,7302,308,239,52,11,869,8,
+2026-11-06,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,163.24,4041,226,201,58,21,609,16,
+2026-11-06,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,36.19,3901,87,67,18,2,158,1,
+2026-11-06,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,65.94,4922,146,124,25,5,145,1,
+2026-11-06,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,30.12,7774,87,68,15,2,158,1,
+2026-11-06,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,14.88,4473,47,35,10,1,29,0,
+2026-11-07,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,33.56,4811,269,213,38,9,711,5,The product photos helped me decide.
+2026-11-07,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,57.42,7611,469,396,98,15,435,7,Can I get this in another color?
+2026-11-07,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,96.86,3037,122,110,27,6,474,5,The product photos helped me decide.
+2026-11-07,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,244.87,7333,337,282,76,17,493,8,The product photos helped me decide.
+2026-11-07,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,81.71,8132,178,141,33,5,395,4,Easy checkout and fast shipping.
+2026-11-07,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,100.75,8117,250,227,62,8,232,3,Great value for the price.
+2026-11-07,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,17.22,5089,57,49,13,1,79,1,Where can I find the return policy?
+2026-11-07,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,13.32,3373,38,36,8,1,29,0,The product photos helped me decide.
+2026-11-08,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,45.40,5740,395,308,79,16,1264,9,
+2026-11-08,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,51.65,7581,442,416,116,21,609,8,
+2026-11-08,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,232.81,6568,331,271,52,14,1106,9,
+2026-11-08,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,284.03,7208,369,291,52,11,319,3,
+2026-11-08,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,119.57,7913,251,222,42,5,395,3,
+2026-11-08,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,46.26,4175,114,84,24,3,87,1,
+2026-11-08,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,16.47,4621,52,45,9,1,79,1,
+2026-11-08,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,11.62,2844,40,30,9,1,29,1,
+2026-11-09,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,33.16,4609,275,255,73,20,1580,12,
+2026-11-09,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,22.63,2942,205,183,44,12,348,4,
+2026-11-09,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,127.08,4682,185,166,44,14,1106,7,
+2026-11-09,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,225.92,7107,300,222,45,12,348,7,
+2026-11-09,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,62.29,6768,151,112,24,5,395,3,
+2026-11-09,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,100.51,7799,229,179,52,9,261,3,
+2026-11-09,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,24.81,7227,78,58,12,1,79,1,
+2026-11-09,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,19.65,4362,60,53,11,1,29,0,
+2026-11-10,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,22.53,3499,186,176,46,8,632,4,Easy checkout and fast shipping.
+2026-11-10,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,28.68,3660,225,210,60,13,377,9,Great value for the price.
+2026-11-10,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,297.95,7695,386,348,92,28,2212,18,Great value for the price.
+2026-11-10,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,103.45,3429,136,119,29,8,232,4,Great value for the price.
+2026-11-10,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,54.56,4058,129,115,35,7,553,5,Where can I find the return policy?
+2026-11-10,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,34.63,2922,78,71,18,3,87,2,Can I get this in another color?
+2026-11-10,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,21.92,5041,67,54,12,1,79,1,Can I get this in another color?
+2026-11-10,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,29.84,7927,96,86,24,3,87,1,Great value for the price.
+2026-11-11,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,46.85,7156,355,262,68,10,790,5,
+2026-11-11,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,44.56,5645,347,312,89,22,638,14,
+2026-11-11,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,233.34,6281,340,290,47,15,1185,10,
+2026-11-11,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,107.11,3747,155,147,25,7,203,6,
+2026-11-11,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,46.41,4562,109,80,20,3,237,1,
+2026-11-11,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,63.80,5856,157,142,31,6,174,2,
+2026-11-11,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,18.58,5677,63,51,11,2,158,2,
+2026-11-11,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,25.55,6969,87,68,11,1,29,0,
+2026-11-12,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,65.27,8148,521,435,131,27,2133,12,
+2026-11-12,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,38.56,6019,298,254,47,11,319,9,
+2026-11-12,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,304.61,8300,444,336,58,21,1659,17,
+2026-11-12,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,310.20,8125,375,305,87,33,957,25,
+2026-11-12,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,62.98,4820,133,113,33,7,553,5,
+2026-11-12,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,44.62,4165,99,79,23,4,116,3,
+2026-11-12,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,20.49,6625,67,62,16,2,158,1,
+2026-11-12,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,19.64,4677,59,54,13,2,58,1,
+2026-11-13,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,64.94,8020,495,361,110,31,2449,18,The product photos helped me decide.
+2026-11-13,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,34.14,4222,261,225,37,9,261,5,Where can I find the return policy?
+2026-11-13,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,217.74,5465,264,233,44,13,1027,6,Where can I find the return policy?
+2026-11-13,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,224.94,7317,302,263,67,21,609,9,Can I get this in another color?
+2026-11-13,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,113.61,8533,272,213,53,8,632,5,Can I get this in another color?
+2026-11-13,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,115.38,8492,250,226,47,9,261,7,Can I get this in another color?
+2026-11-13,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,12.63,3200,36,30,8,1,79,0,The product photos helped me decide.
+2026-11-13,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,31.04,8154,94,80,15,1,29,1,Great value for the price.
+2026-11-14,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,39.49,4547,307,284,76,20,1580,5,
+2026-11-14,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,32.47,4340,273,234,57,9,261,5,
+2026-11-14,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,321.46,7385,402,324,78,16,1264,5,
+2026-11-14,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,251.73,6677,359,301,86,21,609,11,
+2026-11-14,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,52.70,4199,126,102,18,2,158,1,
+2026-11-14,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,74.99,5860,179,143,27,5,145,3,
+2026-11-14,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,32.57,7575,107,95,27,3,237,1,
+2026-11-14,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,23.91,6616,82,67,11,1,29,1,
+2026-11-15,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,40.76,6546,319,274,45,10,790,5,
+2026-11-15,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,19.99,2995,165,129,39,8,232,3,
+2026-11-15,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,283.83,7895,343,267,65,22,1738,18,
+2026-11-15,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,138.76,4657,202,149,35,9,261,6,
+2026-11-15,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,43.06,3733,91,87,16,3,237,2,
+2026-11-15,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,71.47,5778,179,142,40,7,203,6,
+2026-11-15,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,27.05,6046,78,69,20,3,237,2,
+2026-11-15,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,31.19,8459,94,81,20,2,58,2,
+2026-11-16,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,64.43,7576,512,416,116,23,1817,15,Easy checkout and fast shipping.
+2026-11-16,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,50.88,6437,396,321,80,12,348,5,Great value for the price.
+2026-11-16,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,265.51,6590,325,277,73,23,1817,13,Where can I find the return policy?
+2026-11-16,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,250.69,8502,346,261,56,14,406,9,The product photos helped me decide.
+2026-11-16,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,39.32,3448,94,73,13,2,158,2,Great value for the price.
+2026-11-16,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,43.72,3376,101,95,21,4,116,3,The product photos helped me decide.
+2026-11-16,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,37.97,8422,112,92,28,4,316,3,Great value for the price.
+2026-11-16,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,20.58,5954,61,54,17,2,58,2,Easy checkout and fast shipping.
+2026-11-17,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,50.93,6291,448,417,107,25,1975,13,
+2026-11-17,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,41.62,5089,344,298,74,16,464,8,
+2026-11-17,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,236.22,5959,330,286,48,18,1422,7,
+2026-11-17,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,80.64,2931,115,98,22,8,232,4,
+2026-11-17,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,65.13,4641,138,119,32,6,474,2,
+2026-11-17,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,51.78,5335,129,123,35,6,174,3,
+2026-11-17,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,25.78,8327,80,62,15,2,158,2,
+2026-11-17,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,25.52,8182,84,73,14,1,29,1,
+2026-11-18,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,32.65,3950,252,241,52,8,632,3,
+2026-11-18,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,22.84,3106,202,187,40,9,261,3,
+2026-11-18,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,154.22,3325,188,161,42,14,1106,7,
+2026-11-18,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,189.87,5022,241,187,34,8,232,5,
+2026-11-18,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,44.15,4863,109,103,17,3,237,1,
+2026-11-18,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,36.23,3017,81,66,18,3,87,2,
+2026-11-18,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,26.75,7290,79,73,20,2,158,1,
+2026-11-18,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,33.47,8059,107,101,22,2,58,1,
+2026-11-19,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,49.13,7020,383,297,85,16,1264,5,Easy checkout and fast shipping.
+2026-11-19,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,30.09,4501,275,230,44,7,203,5,The product photos helped me decide.
+2026-11-19,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,221.47,5347,280,211,37,14,1106,6,Great value for the price.
+2026-11-19,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,194.55,4898,254,191,48,13,377,8,Great value for the price.
+2026-11-19,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,62.06,6266,148,119,35,5,395,3,Easy checkout and fast shipping.
+2026-11-19,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,41.35,3893,100,85,21,3,87,1,The product photos helped me decide.
+2026-11-19,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,20.42,4423,59,43,13,1,79,1,Where can I find the return policy?
+2026-11-19,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,26.81,6574,91,77,21,2,58,1,Easy checkout and fast shipping.
+2026-11-20,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,40.00,7239,355,290,64,11,869,4,
+2026-11-20,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,27.65,3029,213,199,43,9,261,4,
+2026-11-20,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,333.31,8518,451,346,57,15,1185,11,
+2026-11-20,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,199.03,5060,252,230,70,18,522,12,
+2026-11-20,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,37.26,3112,89,79,14,2,158,1,
+2026-11-20,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,58.47,4795,135,102,31,6,174,2,
+2026-11-20,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,23.73,5766,70,60,16,2,158,1,
+2026-11-20,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,24.80,7499,80,63,11,2,58,1,
+2026-11-21,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,35.33,4614,275,213,49,11,869,6,
+2026-11-21,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,47.06,7542,379,297,52,14,406,4,
+2026-11-21,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,335.89,8038,459,416,121,39,3081,14,
+2026-11-21,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,125.49,3883,169,135,33,10,290,8,
+2026-11-21,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,31.11,3142,72,68,19,3,237,2,
+2026-11-21,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,63.48,4728,133,126,25,4,116,2,
+2026-11-21,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,22.51,6284,78,60,15,1,79,0,
+2026-11-21,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,29.13,6600,92,80,15,1,29,1,
+2026-11-22,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,27.34,3055,223,192,40,3,237,1,The discount code did not work on mobile.
+2026-11-22,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,45.38,5276,384,323,52,6,174,3,Shipping costs were unclear until checkout.
+2026-11-22,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,132.24,2956,167,140,22,9,711,3,Great value for the price.
+2026-11-22,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,270.11,7226,346,254,72,23,667,10,The product photos helped me decide.
+2026-11-22,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,75.08,6753,161,147,36,4,316,3,Where can I find the return policy?
+2026-11-22,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,89.14,8432,197,146,40,8,232,6,The product photos helped me decide.
+2026-11-22,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,10.24,2859,32,24,5,0,0,0,Can I get this in another color?
+2026-11-22,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,12.47,3518,37,35,7,1,29,0,Can I get this in another color?
+2026-11-23,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,54.04,4751,479,424,127,12,948,9,
+2026-11-23,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,40.51,4921,340,319,85,8,232,3,
+2026-11-23,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,311.01,7966,377,340,85,41,3239,10,
+2026-11-23,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,200.39,5735,240,219,55,20,580,12,
+2026-11-23,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,86.74,7991,200,153,41,7,553,3,
+2026-11-23,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,63.45,5373,160,147,31,6,174,4,
+2026-11-23,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,18.05,5844,62,47,12,2,158,1,
+2026-11-23,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,23.19,7829,79,58,12,2,58,2,
+2026-11-24,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,62.65,6711,559,532,112,13,1027,11,
+2026-11-24,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,78.32,7417,671,519,115,9,261,6,
+2026-11-24,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,97.96,3140,142,114,32,12,948,5,
+2026-11-24,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,179.24,4804,247,191,47,12,348,6,
+2026-11-24,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,73.81,7170,158,128,28,4,316,3,
+2026-11-24,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,86.22,8028,202,180,34,6,174,2,
+2026-11-24,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,32.02,7056,96,75,21,2,158,1,
+2026-11-24,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,22.23,5818,69,57,16,2,58,2,
+2026-11-25,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,74.27,7962,594,514,145,14,1106,10,Shipping costs were unclear until checkout.
+2026-11-25,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,103.32,8383,831,734,168,14,406,7,Shipping costs were unclear until checkout.
+2026-11-25,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,170.85,5855,230,200,54,18,1422,8,Easy checkout and fast shipping.
+2026-11-25,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,137.59,4020,197,148,40,19,551,11,Great value for the price.
+2026-11-25,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,46.37,4072,109,90,22,4,316,3,Great value for the price.
+2026-11-25,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,90.01,6379,205,177,36,5,145,3,Great value for the price.
+2026-11-25,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,20.99,4271,61,51,9,1,79,0,Can I get this in another color?
+2026-11-25,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,23.88,6954,69,61,12,1,29,0,Great value for the price.
+2026-11-26,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,71.98,6707,604,541,156,11,869,6,
+2026-11-26,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,84.69,7555,728,612,189,20,580,11,
+2026-11-26,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,274.10,8002,332,245,57,15,1185,7,
+2026-11-26,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,310.80,6963,388,366,93,45,1305,24,
+2026-11-26,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,55.32,4850,115,95,15,2,158,2,
+2026-11-26,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,25.21,2864,63,60,18,4,116,2,
+2026-11-26,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,20.23,5143,69,57,11,1,79,1,
+2026-11-26,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,26.47,6488,84,79,18,2,58,2,
+2026-11-27,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,54.30,6218,454,339,54,5,395,2,
+2026-11-27,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,33.57,2960,302,276,83,9,261,6,
+2026-11-27,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,203.39,6791,282,224,63,25,1975,7,
+2026-11-27,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,169.93,4833,229,201,38,11,319,8,
+2026-11-27,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,81.75,5874,176,163,40,6,474,3,
+2026-11-27,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,60.62,4825,140,124,20,3,87,1,
+2026-11-27,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,11.75,3109,39,29,7,1,79,0,
+2026-11-27,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,18.07,5404,53,45,11,2,58,1,
+2026-11-28,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,39.69,4555,316,248,66,7,553,3,Shipping costs were unclear until checkout.
+2026-11-28,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,92.79,7668,739,641,163,16,464,14,Delivery took longer than expected.
+2026-11-28,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,97.80,3271,137,101,30,9,711,6,Great value for the price.
+2026-11-28,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,212.00,5284,300,263,53,15,435,13,Easy checkout and fast shipping.
+2026-11-28,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,51.89,4171,115,104,20,3,237,2,The product photos helped me decide.
+2026-11-28,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,99.27,8064,249,208,43,9,261,4,Where can I find the return policy?
+2026-11-28,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,27.47,6272,82,62,12,1,79,0,Where can I find the return policy?
+2026-11-28,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,23.42,5700,72,54,11,1,29,1,Where can I find the return policy?
+2026-11-29,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,67.69,5738,558,463,123,11,869,9,
+2026-11-29,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,83.49,7284,675,645,176,15,435,5,
+2026-11-29,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,263.20,7748,323,272,59,26,2054,10,
+2026-11-29,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,160.98,4524,219,184,48,17,493,5,
+2026-11-29,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,83.77,6899,206,186,46,9,711,4,
+2026-11-29,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,58.86,5356,141,106,32,7,203,2,
+2026-11-29,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,32.11,8365,107,88,17,2,158,1,
+2026-11-29,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,22.98,6378,73,59,11,1,29,0,
+2026-11-30,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,33.31,3520,262,219,52,5,395,2,
+2026-11-30,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,47.75,4837,367,276,80,8,232,3,
+2026-11-30,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,120.47,3916,157,124,38,14,1106,5,
+2026-11-30,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,111.48,3418,137,126,32,12,348,4,
+2026-11-30,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,71.46,5410,157,136,29,5,395,1,
+2026-11-30,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,31.31,2880,76,69,20,3,87,2,
+2026-11-30,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,28.77,6460,84,76,19,2,158,1,
+2026-11-30,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,12.98,3559,41,35,8,1,29,0,
+2026-12-01,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,67.32,6139,604,575,105,10,790,3,The discount code did not work on mobile.
+2026-12-01,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,45.59,5012,380,299,58,4,116,3,The discount code did not work on mobile.
+2026-12-01,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,196.75,5394,251,192,33,15,1185,7,Great value for the price.
+2026-12-01,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,166.47,4831,213,197,50,14,406,8,Where can I find the return policy?
+2026-12-01,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,97.37,7482,239,229,63,11,869,8,Where can I find the return policy?
+2026-12-01,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,45.56,5135,114,103,20,4,116,2,Can I get this in another color?
+2026-12-01,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,14.04,3653,44,33,8,1,79,1,The product photos helped me decide.
+2026-12-01,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,20.65,7141,71,59,10,1,29,0,The product photos helped me decide.
+2026-12-02,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,23.49,2866,202,192,42,4,316,2,
+2026-12-02,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,62.25,5660,549,487,138,13,377,7,
+2026-12-02,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,208.22,4415,254,227,42,16,1264,5,
+2026-12-02,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,231.94,5628,285,260,62,20,580,6,
+2026-12-02,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,55.36,4282,120,103,21,3,237,2,
+2026-12-02,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,49.49,4923,117,92,21,3,87,1,
+2026-12-02,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,28.36,7163,91,70,21,3,237,2,
+2026-12-02,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,15.58,5062,50,45,11,1,29,0,
+2026-12-03,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,57.96,7088,533,491,104,9,711,7,
+2026-12-03,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,73.85,7309,626,587,166,11,319,7,
+2026-12-03,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,282.71,8081,363,272,78,34,2686,11,
+2026-12-03,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,272.60,8276,387,321,75,28,812,20,
+2026-12-03,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,88.81,6736,217,195,44,6,474,5,
+2026-12-03,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,41.65,2830,87,67,20,3,87,1,
+2026-12-03,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,10.02,3019,30,23,5,0,0,0,
+2026-12-03,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,19.38,4876,61,55,11,2,58,1,
+2026-12-04,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,65.66,6420,549,521,91,7,553,3,The discount code did not work on mobile.
+2026-12-04,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,56.12,6093,486,360,69,6,174,2,Delivery took longer than expected.
+2026-12-04,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,107.47,3301,145,111,22,10,790,6,Where can I find the return policy?
+2026-12-04,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,283.27,7315,404,356,88,25,725,20,Great value for the price.
+2026-12-04,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,57.55,4750,119,91,18,4,316,1,Where can I find the return policy?
+2026-12-04,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,72.64,5411,169,160,35,7,203,3,Great value for the price.
+2026-12-04,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,18.95,5470,61,48,12,2,158,1,Can I get this in another color?
+2026-12-04,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,13.52,3858,45,38,7,1,29,1,Great value for the price.
+2026-12-05,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,63.48,6100,503,400,121,8,632,2,
+2026-12-05,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,37.70,4332,323,301,49,3,87,2,
+2026-12-05,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,132.61,3159,177,129,33,11,869,6,
+2026-12-05,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,168.68,5519,215,187,53,20,580,12,
+2026-12-05,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,54.41,3705,118,86,24,3,237,1,
+2026-12-05,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,84.16,7330,203,164,29,5,145,2,
+2026-12-05,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,26.53,7164,89,74,18,2,158,1,
+2026-12-05,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,11.21,3400,35,32,8,1,29,0,
+2026-12-06,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,31.58,2836,288,249,45,5,395,1,
+2026-12-06,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,68.56,6215,595,464,87,10,290,4,
+2026-12-06,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,237.30,6862,295,265,53,21,1659,9,
+2026-12-06,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,260.58,6057,342,252,70,22,638,13,
+2026-12-06,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,89.49,7167,218,193,50,6,474,3,
+2026-12-06,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,51.61,4401,113,94,23,3,87,2,
+2026-12-06,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,25.10,6280,80,64,16,2,158,1,
+2026-12-06,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,32.97,7948,103,84,24,3,87,2,
+2026-12-07,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,43.23,4744,337,319,65,6,474,5,Shipping costs were unclear until checkout.
+2026-12-07,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,58.41,6074,488,377,74,8,232,2,Delivery took longer than expected.
+2026-12-07,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,158.82,4456,212,203,43,11,869,5,Can I get this in another color?
+2026-12-07,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,174.10,4537,212,157,32,9,261,3,The product photos helped me decide.
+2026-12-07,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,54.66,5445,129,121,20,4,316,2,The product photos helped me decide.
+2026-12-07,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,46.66,4076,104,80,20,2,58,1,Great value for the price.
+2026-12-07,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,22.39,6472,73,70,18,2,158,2,The product photos helped me decide.
+2026-12-07,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,12.15,3088,40,30,6,1,29,0,Can I get this in another color?
+2026-12-08,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,40.06,3814,309,256,65,5,395,1,
+2026-12-08,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,68.24,7585,631,508,121,13,377,7,
+2026-12-08,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,125.83,2809,160,136,23,9,711,7,
+2026-12-08,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,121.98,3616,152,145,28,11,319,5,
+2026-12-08,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,75.53,6763,179,138,24,4,316,2,
+2026-12-08,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,44.39,3568,100,77,21,4,116,3,
+2026-12-08,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,19.97,5310,66,61,12,1,79,0,
+2026-12-08,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,18.55,3951,56,48,13,1,29,0,
+2026-12-09,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,48.62,5523,387,333,97,10,790,7,
+2026-12-09,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,34.27,3018,282,208,40,4,116,3,
+2026-12-09,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,219.95,5853,281,215,47,18,1422,12,
+2026-12-09,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,232.78,5686,306,238,62,23,667,8,
+2026-12-09,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,73.84,5187,167,126,31,6,474,2,
+2026-12-09,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,113.21,8115,239,199,35,4,116,2,
+2026-12-09,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,27.14,6172,78,71,14,2,158,1,
+2026-12-09,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,15.29,4826,52,49,10,1,29,1,
+2026-12-10,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,39.01,4294,297,283,63,7,553,3,The discount code did not work on mobile.
+2026-12-10,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,80.47,8167,637,485,82,9,261,4,The discount code did not work on mobile.
+2026-12-10,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,223.89,5689,295,239,70,29,2291,11,Easy checkout and fast shipping.
+2026-12-10,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,180.27,5179,250,234,43,18,522,8,Can I get this in another color?
+2026-12-10,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,86.95,5837,180,153,29,4,316,3,The product photos helped me decide.
+2026-12-10,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,28.32,2863,62,58,14,2,58,1,Easy checkout and fast shipping.
+2026-12-10,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,28.13,7496,82,78,21,3,237,2,Great value for the price.
+2026-12-10,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,17.61,4925,59,53,10,1,29,0,Can I get this in another color?
+2026-12-11,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,63.70,7030,497,412,89,7,553,4,
+2026-12-11,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,86.12,7900,761,582,123,8,232,2,
+2026-12-11,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,121.93,4188,171,129,22,9,711,5,
+2026-12-11,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,127.44,3826,153,128,28,9,261,7,
+2026-12-11,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,39.77,3147,83,70,18,3,237,1,
+2026-12-11,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,75.61,6498,179,169,44,9,261,6,
+2026-12-11,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,30.57,7086,96,84,21,2,158,2,
+2026-12-11,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,19.30,5082,65,54,10,1,29,0,
+2026-12-12,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,29.20,3091,248,210,65,6,474,3,
+2026-12-12,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,37.41,4459,319,271,45,5,145,2,
+2026-12-12,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,291.13,6641,362,265,68,32,2528,24,
+2026-12-12,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,106.69,3061,152,145,28,13,377,10,
+2026-12-12,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,69.35,6621,161,133,37,7,553,4,
+2026-12-12,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,100.52,6749,216,196,48,6,174,4,
+2026-12-12,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,19.22,6341,63,49,10,1,79,1,
+2026-12-12,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,17.01,5702,55,48,13,2,58,1,
+2026-12-13,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,53.37,5071,427,346,101,10,790,3,Delivery took longer than expected.
+2026-12-13,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,39.48,3523,312,273,73,5,145,3,The discount code did not work on mobile.
+2026-12-13,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,189.21,5097,241,210,53,15,1185,9,Easy checkout and fast shipping.
+2026-12-13,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,204.66,5506,256,203,59,25,725,7,Great value for the price.
+2026-12-13,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,110.28,8219,244,221,59,10,790,4,The product photos helped me decide.
+2026-12-13,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,107.41,6993,225,193,38,8,232,5,Where can I find the return policy?
+2026-12-13,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,26.20,7341,76,71,17,2,158,1,Easy checkout and fast shipping.
+2026-12-13,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,13.71,3845,45,42,9,1,29,1,Great value for the price.
+2026-12-14,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,33.17,3208,286,261,79,5,395,4,
+2026-12-14,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,33.45,3815,265,199,49,4,116,3,
+2026-12-14,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,189.04,6063,258,228,59,26,2054,22,
+2026-12-14,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,224.30,7005,327,292,76,34,986,14,
+2026-12-14,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,61.88,6580,149,124,29,6,474,4,
+2026-12-14,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,80.60,7627,183,156,40,7,203,4,
+2026-12-14,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,30.06,6284,89,76,14,2,158,1,
+2026-12-14,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,13.39,4125,44,38,9,1,29,1,
+2026-12-15,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,43.05,4887,394,367,71,7,553,2,
+2026-12-15,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,33.44,3177,309,228,42,4,116,2,
+2026-12-15,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,277.69,7373,391,323,61,26,2054,19,
+2026-12-15,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,190.38,5940,273,234,44,20,580,12,
+2026-12-15,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,73.97,6128,154,119,26,3,237,2,
+2026-12-15,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,61.52,6332,144,119,28,4,116,1,
+2026-12-15,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,12.20,3499,37,35,9,1,79,1,
+2026-12-15,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,20.66,4383,63,57,17,2,58,1,
+2026-12-16,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,50.97,4597,400,299,52,5,395,2,Delivery took longer than expected.
+2026-12-16,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,74.27,7373,663,614,125,13,377,8,The discount code did not work on mobile.
+2026-12-16,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,263.25,8488,357,286,65,25,1975,17,Easy checkout and fast shipping.
+2026-12-16,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,215.26,6300,307,230,66,28,812,20,Great value for the price.
+2026-12-16,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,30.61,3270,71,64,14,2,158,1,Can I get this in another color?
+2026-12-16,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,60.91,6205,134,101,22,3,87,2,Easy checkout and fast shipping.
+2026-12-16,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,22.49,6672,65,52,9,1,79,1,Great value for the price.
+2026-12-16,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,16.23,3918,51,41,9,1,29,1,The product photos helped me decide.
+2026-12-17,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,49.04,4201,417,335,100,10,790,6,
+2026-12-17,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,75.15,5943,579,533,157,11,319,6,
+2026-12-17,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,125.66,3646,181,161,32,14,1106,8,
+2026-12-17,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,237.87,7320,346,316,69,20,580,6,
+2026-12-17,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,79.40,8361,189,160,40,5,395,2,
+2026-12-17,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,64.67,6009,144,109,20,4,116,2,
+2026-12-17,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,22.35,6110,67,49,13,1,79,0,
+2026-12-17,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,15.61,3591,52,49,11,1,29,1,
+2026-12-18,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,29.89,2909,274,247,58,6,474,3,
+2026-12-18,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,72.19,7627,614,540,123,12,348,8,
+2026-12-18,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,279.20,7763,364,338,89,33,2607,23,
+2026-12-18,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,90.27,3229,130,108,18,8,232,3,
+2026-12-18,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,90.65,6707,200,161,43,6,474,2,
+2026-12-18,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,122.78,8408,271,206,53,9,261,4,
+2026-12-18,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,16.65,4309,56,42,8,1,79,0,
+2026-12-18,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,28.94,7057,93,88,22,3,87,1,
+2026-12-19,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,66.09,6059,527,463,125,9,711,3,The discount code did not work on mobile.
+2026-12-19,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,78.89,6568,599,542,144,16,464,11,The discount code did not work on mobile.
+2026-12-19,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,185.18,4497,230,176,36,14,1106,5,The product photos helped me decide.
+2026-12-19,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,264.31,6389,324,265,61,23,667,14,Great value for the price.
+2026-12-19,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,65.03,5599,147,113,25,4,316,2,Great value for the price.
+2026-12-19,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,96.18,6980,205,172,28,4,116,1,Can I get this in another color?
+2026-12-19,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,26.48,7371,84,73,16,2,158,2,Where can I find the return policy?
+2026-12-19,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,29.66,6501,86,76,16,2,58,1,The product photos helped me decide.
+2026-12-20,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,70.63,5941,602,576,154,15,1185,12,
+2026-12-20,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,30.74,3766,269,218,36,3,87,2,
+2026-12-20,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,125.31,3803,158,123,32,9,711,8,
+2026-12-20,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,153.94,4132,216,203,33,14,406,4,
+2026-12-20,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,72.47,6257,168,161,28,5,395,2,
+2026-12-20,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,67.64,5310,159,137,31,6,174,5,
+2026-12-20,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,22.96,5423,68,50,14,2,158,1,
+2026-12-20,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,24.45,7486,83,73,16,2,58,1,
+2026-12-21,Metro Backpack | Email,Email,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,44.66,4157,352,274,44,3,237,2,
+2026-12-21,Trail Bottle | Email,Email,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,38.27,3191,304,274,67,7,203,4,
+2026-12-21,Metro Backpack | Paid Search,Paid Search,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,306.43,8458,424,380,89,26,2054,10,
+2026-12-21,Trail Bottle | Paid Search,Paid Search,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,233.08,7734,308,253,61,24,696,12,
+2026-12-21,Metro Backpack | Social Media,Social Media,Metro Backpack,New visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,66.91,5923,150,110,18,4,316,1,
+2026-12-21,Trail Bottle | Social Media,Social Media,Trail Bottle,New visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,103.70,8358,225,207,51,11,319,3,
+2026-12-21,Metro Backpack | Display,Display,Metro Backpack,Returning visitors,Pack your workday in one bag,https://shop.example.com/metro-backpack,Last click,35.60,8228,118,88,21,3,237,3,
+2026-12-21,Trail Bottle | Display,Display,Trail Bottle,Returning visitors,Stay hydrated on the trail,https://shop.example.com/trail-bottle,Last click,9.77,2923,29,24,5,0,0,0,
