@@ -1,4 +1,4 @@
-# Marketing Intelligence & Campaign Copilot
+# Marketing Intelligence & Merchant Growth Copilot
 
 For the private, self-hosted Docker profile with Caddy and Gmail, follow [Live setup](LIVE_SETUP.md). The standard development profile allows open registration.
 
@@ -17,6 +17,8 @@ Choose **Create workspace**, register and confirm your workspace details. Upload
 ![Empty workspace](previews/campus.png)
 
 ## What is implemented
+
+- [Merchant Growth](MERCHANT_GROWTH.md) adds Razorpay test payments, customer segments, attribution, LangGraph investigations, approved provider actions and intervention measurement.
 
 - Cookie sessions, workspace membership, six access levels, expiring invitation codes, SMTP reset and audit history.
 - Live dashboard calculations, date and dimension filters, campaign details, funnel, audience, feedback, source inspection and relationship exploration.
@@ -37,7 +39,7 @@ The six-service Compose stack was run in an isolated project. The checks include
 | Data | Each workspace is a tenant. Roles are enforced by the API. Retention runs in the worker. Source removal leaves existing drafts and report snapshots until their own expiry. |
 | Operations | The browser reads all published pages. Use modest datasets until aggregation and load testing have been expanded. No bundled malware scanning, enterprise SSO, managed backups or independent security audit. |
 
-The application never publishes campaigns. Treat imported documents and model drafts as untrusted. Review [deployment prerequisites](DEPLOYMENT.md) before using real customer information.
+Google and Meta changes stay internal. Mailchimp sending and scheduling require explicit merchant approval. Treat imported documents and model drafts as untrusted. Review [deployment prerequisites](DEPLOYMENT.md) before using real customer information.
 
 
 ## Other views

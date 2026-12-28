@@ -1,3 +1,4 @@
+import {Growth} from "./growth";
 import { createRoot } from "react-dom/client";
 import { useState, useEffect, useRef } from "react";
 import { HashRouter, useLocation, useNavigate } from "react-router-dom";
@@ -36,6 +37,7 @@ const titles = [
   "Activity & Audit Logs",
   "Team Management",
   "Settings",
+  "Merchant Growth",
 ];
 const icons = [
   I.LayoutDashboard,
@@ -58,6 +60,7 @@ const icons = [
   I.History,
   I.UsersRound,
   I.Settings,
+  I.TrendingUp,
 ];
 const paths = titles.map(
   (t) => "/" + t.toLowerCase().replaceAll(" ", "-").replace("&", "and"),
@@ -675,7 +678,7 @@ function App() {
                 </div>
               </div>
             )}
-            {index < 5 || index === 7 || index === 8 ? (
+            {index === 20 ? <Growth /> : index < 5 || index === 7 || index === 8 ? (
               <Analytics index={index} />
             ) : (
               <Tools index={index} />

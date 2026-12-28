@@ -169,3 +169,28 @@ def visible(db, w, light=False):
         )
         .order_by(Record.line)
     ).all()
+
+
+def merchant_table(name):
+    # Provider identifiers and idempotency keys are unique only within a tenant.
+    return type(
+        name,
+        (Scoped, Base),
+        {
+            "__tablename__": name,
+            "ref": Column(String, nullable=False),
+            "status": Column(String, nullable=False),
+            "__table_args__": (UniqueConstraint("w", "ref"),),
+        },
+    )
+
+
+PaymentAccount = merchant_table("payment_connections")
+Order = merchant_table("payment_orders")
+Payment = merchant_table("payment_transactions")
+Refund = merchant_table("payment_refunds")
+PaymentEvent = merchant_table("payment_events")
+PaymentLink = merchant_table("payment_links")
+Action = merchant_table("action_executions")
+Recommendation = merchant_table("growth_recommendations")
+GrowthExperiment = merchant_table("growth_experiments")

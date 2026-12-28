@@ -574,3 +574,342 @@ def test_reset_with_tls(mode, monkeypatch):
         )
         client().post("auth/reset", json=data).raise_for_status()
         assert old.get("me").status_code == 401
+
+
+def test_merchant_growth(monkeypatch):
+    import time, hmac
+    from cryptography.fernet import Fernet
+    import payments, growth
+    from db import Session, PaymentAccount, query
+
+    monkeypatch.setenv("TOKEN_KEY", Fernet.generate_key().decode())
+    c, w = register("merchant")
+    other, v = register("othermerchant")
+    root = w + "growth"
+    now = int(time.time()) - 5
+    calls = []
+
+    def provider(keys, method, path, body=None, params=None):
+        calls.append((method, path, body, params))
+        if path == "payment_links":
+            return dict(
+                body, id="plink_test", status="created", short_url="https://rzp.io/t"
+            )
+        if path == "orders" and params["skip"] == 0 and not params["from"]:
+            return {
+                "items": [dict(id=f"order_{i}", status="created") for i in range(100)]
+            }
+        return {"items": []}
+
+    monkeypatch.setattr(payments, "request", provider)
+    credentials = dict(
+        key="rzp_test_merchant",
+        secret="never-return-this",
+        webhook="signed-event-secret",
+    )
+    assert other.post(root + "/connect", json=credentials).status_code == 403
+    c.post(root + "/connect", json=credentials).raise_for_status()
+    with Session() as db:
+        assert credentials["secret"] not in str(
+            db.scalar(query(PaymentAccount, w[:-1])).data
+        )
+    assert c.post(root + "/sync").json()["orders"] == 100
+    assert calls[2][3]["skip"] == 100
+    c.post(root + "/sync").raise_for_status()
+    assert calls[-1][3]["from"] > 0
+    c.headers.pop("X-Copilot")
+
+    def event(name, eid, entity, valid=True):
+        raw = json.dumps(
+            {
+                "event": name,
+                "created_at": now,
+                "payload": {name.split(".")[0]: {"entity": entity}},
+            }
+        ).encode()
+        signature = hmac.digest(credentials["webhook"].encode(), raw, "sha256").hex()
+        return c.post(
+            "razorpay/webhook/" + w[:-1],
+            content=raw,
+            headers={
+                "X-Razorpay-Signature": signature if valid else "bad",
+                "x-razorpay-event-id": eid,
+            },
+        )
+
+    p = dict(
+        id="pay_test",
+        amount=5000,
+        status="authorized",
+        created_at=now,
+        currency="INR",
+        order_id="order_1",
+        notes=dict(
+            campaign="Winter",
+            first_touch="Search",
+            last_touch="Email",
+            utm_campaign="Offer",
+            customer_ref="opaque",
+            product="Tea,Coffee",
+        ),
+    )
+    assert event("payment.authorized", "e1", p, False).status_code == 401
+    event("payment.authorized", "e1", p).raise_for_status()
+    assert c.get(root).json()["current"]["total"]["gross"] == 0
+    event("payment.captured", "e2", dict(p, status="captured")).raise_for_status()
+    assert event("payment.captured", "e2", dict(p, status="captured")).json()[
+        "duplicate"
+    ]
+    event("payment.authorized", "late", p).raise_for_status()
+    event(
+        "payment.failed",
+        "e3",
+        dict(p, id="pay_failure", status="failed", error_reason="insufficient_funds"),
+    ).raise_for_status()
+    r = dict(
+        id="rfnd_1",
+        payment_id="pay_test",
+        currency="INR",
+        amount=300,
+        created_at=now,
+        status="pending",
+    )
+    event("refund.created", "e4", r).raise_for_status()
+    assert c.get(root).json()["current"]["total"]["net"] == 5000
+    event("refund.processed", "e5", dict(r, status="processed")).raise_for_status()
+    c.headers["X-Copilot"] = "1"
+    for model, expected in zip(growth.MODELS, ["Winter", "Search", "Email", "Offer"]):
+        result = c.get(root + "?model=" + model).raise_for_status().json()
+        assert result["current"]["campaigns"][0]["campaign"] == expected
+        assert result["current"]["total"] == dict(
+            attempts=2,
+            captures=1,
+            failed=1,
+            success_pct=50,
+            gross=5000,
+            refunds=300,
+            net=4700,
+        )
+        assert result["customers"][0]["segments"] == ["New"]
+        assert result["pairs"] == {"Coffee + Tea": 1}
+        assert credentials["webhook"] not in str(result)
+    assert other.get(root).status_code == 403
+    assert not other.get(v + "growth").json()["transactions"]
+    with Session() as db:
+
+        def model_call(prompt):
+            assert "opaque" not in prompt and "pay_test" not in prompt
+            return {"a": "answer", "b": "proposal"}
+
+        answer = growth.investigate(db, w[:-1], result, "Revenue?", model_call)
+        assert "pay_test" in answer["evidence"]
+    payload = dict(
+        id="a" * 32,
+        kind="link",
+        params=dict(amount=149900, description="Tea", expiry=now + 3600),
+    )
+    calls.clear()
+    for _ in range(2):
+        assert c.post(root + "/propose", json=payload).json()["status"] == "pending"
+    assert not calls
+    approve = root + "/actions/" + payload["id"] + "/approve"
+    assert other.post(approve).status_code == 403
+    result = c.post(approve).raise_for_status().json()
+    assert result["status"] == "completed", result
+    assert c.post(approve).status_code == 409
+    assert len(calls) == 1 and calls[0][2]["reference_id"] == payload["id"]
+    c.post(
+        root + "/experiments", json=dict(action=payload["id"], days=7, exposure=10)
+    ).raise_for_status()
+    assert c.get(root).json()["experiments"][0]["before"]["net"] == 4700
+    c.post(root + "/disconnect").raise_for_status()
+    assert c.post(root + "/sync").status_code == 409
+
+
+def test_merchant_approvals(monkeypatch):
+    from cryptography.fernet import Fernet
+    import merchant_actions
+    from db import Session, User, select, uid
+    from providers import store_connection
+
+    monkeypatch.setenv("TOKEN_KEY", Fernet.generate_key().decode())
+    c, w = register("approver")
+    root = w + "growth"
+    with Session() as db:
+        u = db.scalar(select(User).where(User.email == "approver@example.com"))
+        for provider, account in [("Mailchimp", "us1"), ("HubSpot", "100")]:
+            store_connection(
+                db, w[:-1], account, dict(access_token="private"), u, provider
+            )
+        db.commit()
+    requests = []
+    live = {}
+
+    def remote(base, token, method, path, body=None):
+        requests.append((method, path))
+        if path == "campaigns":
+            live.update(body, status="save")
+            return {"id": "campaign1"}
+        if path.endswith("/content"):
+            return {"html": "approved"}
+        if path == "campaigns/campaign1":
+            return live
+        return {"id": "task1"}
+
+    monkeypatch.setattr(merchant_actions, "remote", remote)
+
+    def proposal(kind, **params):
+        return c.post(root + "/propose", json=dict(id=uid(), kind=kind, params=params))
+
+    def decide(r, decision="approve"):
+        return (
+            c.post(
+                root + "/actions/" + r.raise_for_status().json()["id"] + "/" + decision
+            )
+            .raise_for_status()
+            .json()
+        )
+
+    draft = dict(
+        audience="aud1",
+        subject="News",
+        sender="Merchant",
+        reply_to="merchant@example.com",
+        content="Offer",
+    )
+    assert proposal("draft", **draft).status_code == 422
+    policy = c.get(root).json()["policy"]
+    policy["audiences"] = ["aud1"]
+    c.post(root + "/policy", json=policy).raise_for_status()
+    assert decide(proposal("draft", **draft), "reject")["status"] == "rejected"
+    assert not requests
+    created = decide(proposal("draft", **draft))
+    assert created["status"] == "completed", created
+    send = proposal("send", draft_id=created["id"])
+    live["recipients"]["list_id"] = "different"
+    assert decide(send)["status"] == "failed"
+    assert not any(path.endswith("/send") for _, path in requests)
+    assert (
+        proposal("update_contact", contact="1", property="email", value="x").status_code
+        == 422
+    )
+    assert (
+        decide(proposal("interaction", contact="1", content="Clicked offer"))["status"]
+        == "completed"
+    )
+    assert requests[-1] == ("POST", "objects/notes")
+    count = len(requests)
+    assert (
+        decide(
+            proposal(
+                "ad_proposal", platform="Meta Ads", campaign="Test", content="Copy"
+            )
+        )["status"]
+        == "completed"
+    )
+    assert len(requests) == count
+
+
+def test_merchant_event_inbox(monkeypatch):
+    import hmac, time, payments
+    from cryptography.fernet import Fernet
+    from db import Session, PaymentEvent, Payment, query
+    from redis import Redis
+
+    monkeypatch.setenv("TOKEN_KEY", Fernet.generate_key().decode())
+    c, w = register("inbox")
+    monkeypatch.setattr(payments, "request", lambda *args, **kwargs: {})
+    secret = "webhook-inbox-secret"
+    c.post(
+        w + "growth/connect",
+        json=dict(key="rzp_test_box", secret="secret", webhook=secret),
+    ).raise_for_status()
+    url = os.getenv("MERCHANT_TEST_REDIS")
+    monkeypatch.setenv("REDIS_URL", url or "redis://127.0.0.1:1")
+    entity = dict(
+        id="pay_inbox",
+        status="captured",
+        amount=900,
+        currency="INR",
+        created_at=int(time.time()),
+    )
+    raw = json.dumps(
+        dict(event="payment.captured", payload=dict(payment=dict(entity=entity)))
+    ).encode()
+    tenant = w[:-1]
+    with Session() as db:
+        assert payments.receive(
+            db, tenant, raw, hmac.digest(secret.encode(), raw, "sha256").hex(), "event"
+        )["queued"]
+        assert db.scalar(query(Payment, tenant)) is None
+        db.scalar(query(PaymentEvent, tenant)).at -= 60
+        db.commit()
+    if url:
+        payload = Redis.from_url(url).lpop("merchant-events")
+        assert json.loads(payload) == [tenant, "event"]
+    payments.recover_events()
+    payments.process_event(tenant, "event")
+    with Session() as db:
+        assert db.scalar(query(PaymentEvent, tenant)).status == "processed"
+        assert len(db.scalars(query(Payment, tenant)).all()) == 1
+
+
+def test_merchant_checkout_and_attribution(monkeypatch):
+    from cryptography.fernet import Fernet
+    import payments, time, hmac
+    from db import uid
+
+    monkeypatch.setenv("TOKEN_KEY", Fernet.generate_key().decode())
+    c, w = register("checkoutowner")
+    root = w + "growth"
+    now = int(time.time()) - 20
+    secret = "provider-key-secret"
+
+    def request(keys, method, path, body=None, params=None):
+        if path == "orders":
+            return dict(body, id="order_A", status="created", created_at=now)
+        if path == "payments/pay_A":
+            return dict(
+                id="pay_A",
+                order_id="order_A",
+                currency="INR",
+                amount=5000,
+                status="captured",
+                created_at=now,
+            )
+        return {}
+
+    monkeypatch.setattr(payments, "request", request)
+    c.post(
+        root + "/connect",
+        json=dict(
+            key="rzp_test_checkout", secret=secret, webhook="checkout-test-secret"
+        ),
+    ).raise_for_status()
+    ref = uid()
+    c.post(
+        root + "/propose",
+        json=dict(
+            id=ref,
+            kind="order",
+            params=dict(amount=5000, description="Sale", campaign="Store"),
+        ),
+    ).raise_for_status()
+    assert (
+        c.post(root + "/actions/" + ref + "/approve").json()["external_id"] == "order_A"
+    )
+    callback = dict(order="order_A", payment="pay_A", signature="bad")
+    assert c.post(root + "/verify", json=callback).status_code == 401
+    callback["signature"] = hmac.digest(
+        secret.encode(), b"order_A|pay_A", "sha256"
+    ).hex()
+    for _ in range(2):
+        c.post(root + "/verify", json=callback).raise_for_status()
+    result = c.get(root).json()["current"]
+    assert result["total"]["attempts"] == 1
+    assert result["campaigns"][0]["campaign"] == "Store"
+    assert result["campaigns"][0]["net"] == 5000
+    assert (
+        c.get(root + "?model=last_touch").json()["current"]["campaigns"][0]["campaign"]
+        == "Unattributed"
+    )

@@ -81,7 +81,7 @@ def configure():
     if any(any(c in v for c in "\r\n'\x00\\") for v in env.values()):
         raise SystemExit("Unsupported characters in configuration")
     with tempfile.NamedTemporaryFile(
-        mode="w", encoding="utf8", dir=".", prefix=".env.live.", delete=False
+        mode="w", encoding="utf8", dir=target.parent, prefix=".env.live.", delete=False
     ) as f:
         for key, v in env.items():
             f.write(f"{key}='{v}'\n")
