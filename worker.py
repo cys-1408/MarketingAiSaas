@@ -1,3 +1,4 @@
+import payments
 import redis
 from app import *
 
@@ -12,9 +13,10 @@ next_check = 0
 while True:
     try:
         queue.set("copilot:worker:heartbeat", str(time.time()), ex=180)
-        item = queue.blpop("ingest", timeout=5)
+        item = queue.blpop(["merchant-events", "ingest"], timeout=5)
         if item:
-            run(*json.loads(item[1]))
+            handler = payments.process_event if item[0] == b"merchant-events" else run
+            handler(*json.loads(item[1]))
     except redis.RedisError:
         logging.warning("Redis unavailable. Retrying after database recovery scan.")
         time.sleep(5)
@@ -30,6 +32,11 @@ while True:
 
     if time.time() >= next_check:
         next_check = time.time() + 60
+        try:
+            payments.recover_events()
+            growth_api.run_due()
+        except Exception:
+            logging.warning("Merchant recovery will retry on next sweep")
         with Session() as db:
             for w in db.scalars(select(Workspace.id)).all():
                 try:

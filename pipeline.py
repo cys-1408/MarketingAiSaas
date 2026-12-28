@@ -8,7 +8,7 @@ STAGES = "Registration|File inspection|Format detection|Classification|Extractio
 FORMATS = "csv tsv xlsx pdf docx md markdown txt html json".split()
 NUM = "spend impressions clicks sessions leads purchases revenue new_customers".split()
 FIELDS = (
-    "date campaign channel product segment message landing_page attribution feedback document".split()
+    "date campaign ga4_campaign_id customer_ref channel product segment message landing_page attribution feedback document".split()
     + NUM
 )
 ALIASES = dict(
@@ -264,7 +264,13 @@ def run(w, id):
                     if a.get(k) in ("", None) or not target:
                         continue
                     try:
-                        converted[i][target] = validate(target, a[k])
+                        if target == "customer_ref":
+                            opaque = str(a[k]).strip()
+                            if not re.fullmatch(r"[a-zA-Z0-9_-]{1,80}", opaque):
+                                raise ValueError()
+                            converted[i][target] = hashlib.sha256((w + "|" + opaque).encode()).hexdigest()[:20]
+                        else:
+                            converted[i][target] = validate(target, a[k])
                     except (ValueError, TypeError):
                         issues[k] = f"Invalid {target} at record {i + 1}"
             review = [

@@ -6,7 +6,7 @@ from db import *
 
 def ga4(account, token, start, end):
     data = []
-    names = ["date", "sessionCampaignName", "sessionDefaultChannelGroup"]
+    names = ["date", "sessionCampaignName", "sessionDefaultChannelGroup", "sessionCampaignId"]
     metrics = ["sessions", "ecommercePurchases", "purchaseRevenue"]
     with httpx.Client(timeout=25) as client:
         for page in range(11):
@@ -30,7 +30,7 @@ def ga4(account, token, start, end):
             if body.get("rowCount", 0) > 10000:
                 raise ValueError("Import exceeds 10,000 records")
             for a in body.get("rows", []):
-                date, campaign, channel = [x["value"] for x in a["dimensionValues"]]
+                date, campaign, channel, ga4_id = [x["value"] for x in a["dimensionValues"]]
                 sessions, purchases, revenue = [x["value"] for x in a["metricValues"]]
                 data.append(
                     dict(
@@ -41,6 +41,7 @@ def ga4(account, token, start, end):
                         purchases=purchases,
                         revenue=revenue,
                         attribution="GA4 session acquisition",
+                        ga4_campaign_id=ga4_id,
                     )
                 )
             if len(data) >= body.get("rowCount", 0):

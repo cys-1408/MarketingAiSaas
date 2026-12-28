@@ -68,7 +68,7 @@ async def conflict(request, exc):
 async def control(r: Request, call):
     if r.method != "GET":
         if r.headers.get("sec-fetch-site") == "cross-site" or (
-            not r.url.path.startswith("/api/v1/bridge/")
+            not r.url.path.startswith(("/api/v1/bridge/", "/api/v1/razorpay/webhook/"))
             and r.headers.get("x-copilot") != "1"
         ):
             return Response(status_code=403)
@@ -1020,6 +1020,8 @@ def actions(w: str, action: str, p: dict, u=USER, db=DB):
 from providers import register, configured
 
 register(api, USER, DB, role, roles, upload, audit, check)
+import growth_api
+growth_api.register(api, USER, DB, role, roles, audit, infer, desktop_model)
 app.include_router(api)
 if Path("dist").exists():
     app.mount("/", StaticFiles(directory="dist", html=True), name="ui")

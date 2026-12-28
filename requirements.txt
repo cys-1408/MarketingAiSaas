@@ -14,7 +14,7 @@ langchain
 rank-bm25
 qdrant-client
 neo4j
-mcp
+mcp==2.4.0
 pytest
 ruff
 cryptography
