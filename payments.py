@@ -42,6 +42,36 @@ def credentials(a):
     return json.loads(box().decrypt(a.data["vault"].encode()))
 
 
+def rejection(response, method, path):
+    # Error descriptions can echo private input. Only expose known categories.
+    try:
+        payload = response.json()
+    except ValueError:
+        payload = {}
+    error = payload.get("error") if isinstance(payload, dict) else None
+    error = error if isinstance(error, dict) else {}
+    resource = path.split("/")[0]
+    details = [f"HTTP {response.status_code}"]
+    field = str(error.get("field") or error.get("parameter") or "")
+    description = str(error.get("description", "")).lower()
+    if field in ("from", "to", "count", "skip"):
+        details.append(f"invalid parameter: {field}")
+    elif any(x in description for x in ("authentication", "api key", "invalid key")):
+        details.append("check test credentials")
+    elif any(
+        x in description
+        for x in ("permission", "access denied", "not enabled", "not allowed")
+    ):
+        details.append("check account permissions")
+    elif any(x in description for x in ("timestamp", "date range", "time range")):
+        details.append("check date range and system clock")
+    elif error.get("code") in ("BAD_REQUEST_ERROR", "GATEWAY_ERROR", "SERVER_ERROR"):
+        details.append(error["code"])
+    return HTTPException(
+        502, f"Razorpay rejected {method} /{resource} ({', '.join(details)})"
+    )
+
+
 def request(keys, method, path, body=None, params=None):
     for attempt in range(3):
         try:
@@ -56,9 +86,7 @@ def request(keys, method, path, body=None, params=None):
             if r.is_success:
                 return r.json()
             if r.status_code not in (429, 500, 502, 503, 504):
-                raise HTTPException(
-                    502, f"Razorpay rejected the request (HTTP {r.status_code})"
-                )
+                raise rejection(r, method, path)
         except httpx.TransportError:
             pass
         if method != "GET" or attempt == 2:
@@ -263,6 +291,9 @@ def sync(db, w):
     keys = credentials(a)
     end = int(time.time())
     start = max(0, int(a.data.get("last", 0)) - 3600)
+    # No cursor on the first sync. Do not send a 1970-to-present date range.
+    # Later runs retain the overlap for payments created near the cutoff.
+    window = {"from": start, "to": end} if 0 < start < end else {}
     counts = {}
     for path, kind in [
         ("orders", "order"),
@@ -275,7 +306,7 @@ def sync(db, w):
                 keys,
                 "GET",
                 path,
-                params={"from": start, "to": end, "count": 100, "skip": offset},
+                params={**window, "count": 100, "skip": offset},
             )["items"]
             for entity in page:
                 merge(db, w, kind, clean(entity))
