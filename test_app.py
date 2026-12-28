@@ -595,7 +595,7 @@ def test_merchant_growth(monkeypatch):
             return dict(
                 body, id="plink_test", status="created", short_url="https://rzp.io/t"
             )
-        if path == "orders" and params["skip"] == 0 and not params["from"]:
+        if path == "orders" and params["skip"] == 0 and "from" not in params:
             return {
                 "items": [dict(id=f"order_{i}", status="created") for i in range(100)]
             }
@@ -615,6 +615,8 @@ def test_merchant_growth(monkeypatch):
         )
     assert c.post(root + "/sync").json()["orders"] == 100
     assert calls[2][3]["skip"] == 100
+    assert [call[1] for call in calls[1:]] == ["orders", "orders", "payments", "refunds"]
+    assert all(set(call[3]) == {"count", "skip"} for call in calls[1:])
     c.post(root + "/sync").raise_for_status()
     assert calls[-1][3]["from"] > 0
     c.headers.pop("X-Copilot")
@@ -913,3 +915,22 @@ def test_merchant_checkout_and_attribution(monkeypatch):
         c.get(root + "?model=last_touch").json()["current"]["campaigns"][0]["campaign"]
         == "Unattributed"
     )
+
+
+def test_razorpay_sync_diagnostics(monkeypatch):
+    import httpx
+    import payments
+    from fastapi import HTTPException
+
+    responses = [
+        httpx.Response(400, json={"error": {"field": "from", "description": "sensitive"}}),
+        httpx.Response(400, text="sensitive"),
+    ]
+    monkeypatch.setattr(httpx, "request", lambda *args, **kwargs: responses.pop(0))
+    for path in ("orders", "refunds"):
+        with pytest.raises(HTTPException) as exc:
+            payments.request({"key": "test", "secret": "sensitive"}, "GET", path)
+        assert f"GET /{path} (HTTP 400" in exc.value.detail
+        assert "sensitive" not in exc.value.detail
+        if path == "orders":
+            assert "invalid parameter: from" in exc.value.detail
